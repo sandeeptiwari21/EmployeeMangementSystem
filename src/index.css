@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body{
+  background-color:#111;
+  color:#fff;
+}
+
+#tasklist::-webkit-scrollbar{
+  background-color: transparent;
+  height: 5px;
+}
+ #tasklist::-webkit-scrollbar-thumb{
+  background-color: rgb(143,143,143);
+  border-radius: 50px;
+ }
